@@ -7,14 +7,14 @@
           "adjclose": [
             {
               "adjclose": [
-                178.1083984375
+                178.29840087890625
               ]
             }
           ],
           "quote": [
             {
               "close": [
-                178.1083984375
+                178.29840087890625
               ],
               "high": [
                 178.6082000732422
@@ -61,20 +61,20 @@
           "fiftyTwoWeekLow": 175.172,
           "firstTradeDate": null,
           "fullExchangeName": "NYSE American",
-          "fulldayChange": 2.9327,
-          "fulldayChangePercent": 1.6741,
-          "fulldayPrice": 178.1084,
+          "fulldayChange": 3.1227,
+          "fulldayChangePercent": 1.7822,
+          "fulldayPrice": 178.2984,
           "gmtoffset": -18000,
           "hasPrePostMarketData": false,
           "instrumentType": "INDEX",
           "longName": "Northern Trust iBoxx 5-Year Tar",
           "priceHint": 2,
           "range": "5d",
-          "regularMarketChangePercent": 1.6741,
+          "regularMarketChangePercent": 1.7822,
           "regularMarketDayHigh": 178.6082,
           "regularMarketDayLow": 175.172,
-          "regularMarketPrice": 178.1084,
-          "regularMarketTime": 1796225145,
+          "regularMarketPrice": 178.2984,
+          "regularMarketTime": 1796226045,
           "regularMarketVolume": 0,
           "shortName": "Northern Trust iBoxx 5-Year Tar",
           "symbol": "^XOP-IV",
@@ -85,7 +85,7 @@
           ]
         },
         "timestamp": [
-          1796225145
+          1796226045
         ]
       }
     ]
