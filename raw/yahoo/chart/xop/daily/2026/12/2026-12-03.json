@@ -11,7 +11,7 @@
                 171.99000549316406,
                 175.19000244140625,
                 175.80999755859375,
-                172.38999938964844
+                172.0800018310547
               ]
             }
           ],
@@ -22,7 +22,7 @@
                 171.99000549316406,
                 175.19000244140625,
                 175.80999755859375,
-                172.38999938964844
+                172.0800018310547
               ],
               "high": [
                 171.3800048828125,
@@ -36,7 +36,7 @@
                 171.11000061035156,
                 174.9199981689453,
                 175.72999572753906,
-                172.2100067138672
+                171.94000244140625
               ],
               "open": [
                 170.4199981689453,
@@ -50,7 +50,7 @@
                 2734500,
                 2800600,
                 1705200,
-                1884976
+                2188549
               ]
             }
           ]
@@ -85,21 +85,21 @@
           "fiftyTwoWeekLow": 123.16,
           "firstTradeDate": 1150983000,
           "fullExchangeName": "NYSEArca",
-          "fulldayChange": -3.42,
-          "fulldayChangePercent": -1.945,
-          "fulldayPrice": 172.39,
+          "fulldayChange": -3.73,
+          "fulldayChangePercent": -2.122,
+          "fulldayPrice": 172.08,
           "gmtoffset": -18000,
           "hasPrePostMarketData": true,
           "instrumentType": "ETF",
           "longName": "State Street SPDR S&P Oil & Gas Exploration & Production ETF",
           "priceHint": 2,
           "range": "5d",
-          "regularMarketChangePercent": -1.945,
+          "regularMarketChangePercent": -2.122,
           "regularMarketDayHigh": 175.505,
-          "regularMarketDayLow": 172.21,
-          "regularMarketPrice": 172.39,
-          "regularMarketTime": 1796330663,
-          "regularMarketVolume": 1884976,
+          "regularMarketDayLow": 171.94,
+          "regularMarketPrice": 172.08,
+          "regularMarketTime": 1796331455,
+          "regularMarketVolume": 2188549,
           "shortName": "State Street SPDR S&P Oil & Gas",
           "symbol": "XOP",
           "timezone": "EST",
