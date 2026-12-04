@@ -7,23 +7,23 @@
           "adjclose": [
             {
               "adjclose": [
-                172.2821044921875
+                172.07949829101562
               ]
             }
           ],
           "quote": [
             {
               "close": [
-                172.2821044921875
+                172.07949829101562
               ],
               "high": [
-                175.74560546875
+                0.0
               ],
               "low": [
-                172.23379516601562
+                0.0
               ],
               "open": [
-                175.74560546875
+                0.0
               ],
               "volume": [
                 0
@@ -36,45 +36,45 @@
           "currency": "USD",
           "currentTradingPeriod": {
             "post": {
-              "end": 1796346000,
+              "end": 1796432400,
               "gmtoffset": -18000,
-              "start": 1796331600,
+              "start": 1796418000,
               "timezone": "EST"
             },
             "pre": {
-              "end": 1796308200,
+              "end": 1796394600,
               "gmtoffset": -18000,
-              "start": 1796288400,
+              "start": 1796374800,
               "timezone": "EST"
             },
             "regular": {
-              "end": 1796331600,
+              "end": 1796418000,
               "gmtoffset": -18000,
-              "start": 1796308200,
+              "start": 1796394600,
               "timezone": "EST"
             }
           },
           "dataGranularity": "1d",
           "exchangeName": "ASE",
           "exchangeTimezoneName": "America/New_York",
-          "fiftyTwoWeekHigh": 175.7456,
-          "fiftyTwoWeekLow": 172.2338,
+          "fiftyTwoWeekHigh": 0.0,
+          "fiftyTwoWeekLow": 0.0,
           "firstTradeDate": null,
           "fullExchangeName": "NYSE American",
-          "fulldayChange": -3.462,
-          "fulldayChangePercent": -1.9701,
-          "fulldayPrice": 172.2821,
+          "fulldayChange": -3.6646,
+          "fulldayChangePercent": -2.0852,
+          "fulldayPrice": 172.0795,
           "gmtoffset": -18000,
           "hasPrePostMarketData": false,
           "instrumentType": "INDEX",
           "longName": "Northern Trust iBoxx 5-Year Tar",
           "priceHint": 2,
           "range": "5d",
-          "regularMarketChangePercent": -1.9701,
-          "regularMarketDayHigh": 175.7456,
-          "regularMarketDayLow": 172.2338,
-          "regularMarketPrice": 172.2821,
-          "regularMarketTime": 1796329185,
+          "regularMarketChangePercent": -2.0852,
+          "regularMarketDayHigh": 0.0,
+          "regularMarketDayLow": 0.0,
+          "regularMarketPrice": 172.0795,
+          "regularMarketTime": 1796333385,
           "regularMarketVolume": 0,
           "shortName": "Northern Trust iBoxx 5-Year Tar",
           "symbol": "^XOP-IV",
@@ -85,7 +85,7 @@
           ]
         },
         "timestamp": [
-          1796329185
+          1796333385
         ]
       }
     ]

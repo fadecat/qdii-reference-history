@@ -11,7 +11,7 @@
                 171.99000549316406,
                 175.19000244140625,
                 175.80999755859375,
-                172.0800018310547
+                172.10000610351562
               ]
             }
           ],
@@ -22,14 +22,14 @@
                 171.99000549316406,
                 175.19000244140625,
                 175.80999755859375,
-                172.0800018310547
+                172.10000610351562
               ],
               "high": [
                 171.3800048828125,
                 172.7100067138672,
                 177.6699981689453,
                 178.61000061035156,
-                175.5050048828125
+                175.50999450683594
               ],
               "low": [
                 169.50999450683594,
@@ -43,14 +43,14 @@
                 171.39999389648438,
                 175.07000732421875,
                 176.6199951171875,
-                173.2449951171875
+                173.25
               ],
               "volume": [
                 1405000,
                 2734500,
                 2800600,
                 1705200,
-                2188549
+                2441400
               ]
             }
           ]
@@ -60,21 +60,21 @@
           "currency": "USD",
           "currentTradingPeriod": {
             "post": {
-              "end": 1796346000,
+              "end": 1796432400,
               "gmtoffset": -18000,
-              "start": 1796331600,
+              "start": 1796418000,
               "timezone": "EST"
             },
             "pre": {
-              "end": 1796308200,
+              "end": 1796394600,
               "gmtoffset": -18000,
-              "start": 1796288400,
+              "start": 1796374800,
               "timezone": "EST"
             },
             "regular": {
-              "end": 1796331600,
+              "end": 1796418000,
               "gmtoffset": -18000,
-              "start": 1796308200,
+              "start": 1796394600,
               "timezone": "EST"
             }
           },
@@ -85,21 +85,21 @@
           "fiftyTwoWeekLow": 123.16,
           "firstTradeDate": 1150983000,
           "fullExchangeName": "NYSEArca",
-          "fulldayChange": -3.73,
-          "fulldayChangePercent": -2.122,
-          "fulldayPrice": 172.08,
+          "fulldayChange": -1.39,
+          "fulldayChangePercent": -0.808,
+          "fulldayPrice": 170.71,
           "gmtoffset": -18000,
           "hasPrePostMarketData": true,
           "instrumentType": "ETF",
           "longName": "State Street SPDR S&P Oil & Gas Exploration & Production ETF",
           "priceHint": 2,
           "range": "5d",
-          "regularMarketChangePercent": -2.122,
+          "regularMarketChangePercent": -2.11,
           "regularMarketDayHigh": 175.505,
           "regularMarketDayLow": 171.94,
-          "regularMarketPrice": 172.08,
-          "regularMarketTime": 1796331455,
-          "regularMarketVolume": 2188549,
+          "regularMarketPrice": 172.1,
+          "regularMarketTime": 1796331600,
+          "regularMarketVolume": 2426285,
           "shortName": "State Street SPDR S&P Oil & Gas",
           "symbol": "XOP",
           "timezone": "EST",
