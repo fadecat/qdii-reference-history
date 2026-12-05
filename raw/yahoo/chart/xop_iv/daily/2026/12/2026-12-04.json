@@ -1,0 +1,93 @@
+{
+  "chart": {
+    "error": null,
+    "result": [
+      {
+        "indicators": {
+          "adjclose": [
+            {
+              "adjclose": [
+                171.58740234375
+              ]
+            }
+          ],
+          "quote": [
+            {
+              "close": [
+                171.58740234375
+              ],
+              "high": [
+                172.07969665527344
+              ],
+              "low": [
+                169.32029724121094
+              ],
+              "open": [
+                172.07969665527344
+              ],
+              "volume": [
+                0
+              ]
+            }
+          ]
+        },
+        "meta": {
+          "chartPreviousClose": 172.0795,
+          "currency": "USD",
+          "currentTradingPeriod": {
+            "post": {
+              "end": 1796432400,
+              "gmtoffset": -18000,
+              "start": 1796418000,
+              "timezone": "EST"
+            },
+            "pre": {
+              "end": 1796394600,
+              "gmtoffset": -18000,
+              "start": 1796374800,
+              "timezone": "EST"
+            },
+            "regular": {
+              "end": 1796418000,
+              "gmtoffset": -18000,
+              "start": 1796394600,
+              "timezone": "EST"
+            }
+          },
+          "dataGranularity": "1d",
+          "exchangeName": "ASE",
+          "exchangeTimezoneName": "America/New_York",
+          "fiftyTwoWeekHigh": 172.0797,
+          "fiftyTwoWeekLow": 169.3203,
+          "firstTradeDate": null,
+          "fullExchangeName": "NYSE American",
+          "fulldayChange": -0.4921,
+          "fulldayChangePercent": -0.286,
+          "fulldayPrice": 171.5874,
+          "gmtoffset": -18000,
+          "hasPrePostMarketData": false,
+          "instrumentType": "INDEX",
+          "longName": "Northern Trust iBoxx 5-Year Tar",
+          "priceHint": 2,
+          "range": "5d",
+          "regularMarketChangePercent": -0.286,
+          "regularMarketDayHigh": 172.0797,
+          "regularMarketDayLow": 169.3203,
+          "regularMarketPrice": 171.5874,
+          "regularMarketTime": 1796419785,
+          "regularMarketVolume": 0,
+          "shortName": "Northern Trust iBoxx 5-Year Tar",
+          "symbol": "^XOP-IV",
+          "timezone": "EST",
+          "validRanges": [
+            "1d",
+            "5d"
+          ]
+        },
+        "timestamp": [
+          1796419785
+        ]
+      }
+    ]
+  }
+}
