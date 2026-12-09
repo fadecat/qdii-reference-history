@@ -60,21 +60,21 @@
           "currency": "USD",
           "currentTradingPeriod": {
             "post": {
-              "end": 1796778000,
+              "end": 1796864400,
               "gmtoffset": -18000,
-              "start": 1796763600,
+              "start": 1796850000,
               "timezone": "EST"
             },
             "pre": {
-              "end": 1796740200,
+              "end": 1796826600,
               "gmtoffset": -18000,
-              "start": 1796720400,
+              "start": 1796806800,
               "timezone": "EST"
             },
             "regular": {
-              "end": 1796763600,
+              "end": 1796850000,
               "gmtoffset": -18000,
-              "start": 1796740200,
+              "start": 1796826600,
               "timezone": "EST"
             }
           },
