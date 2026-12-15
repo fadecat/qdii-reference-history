@@ -1,7 +1,7 @@
 {
-  "captured_at_new_york": "2026-12-15T09:57:34.553271-05:00",
-  "captured_at_shanghai": "2026-12-15T22:57:34.553271+08:00",
-  "captured_at_utc": "2026-12-15T14:57:34.553271+00:00",
+  "captured_at_new_york": "2026-12-15T10:03:33.299071-05:00",
+  "captured_at_shanghai": "2026-12-15T23:03:33.299071+08:00",
+  "captured_at_utc": "2026-12-15T15:03:33.299071+00:00",
   "encoded_symbol": "XOP",
   "history_summary": {
     "bar_count": 5,
@@ -9,15 +9,15 @@
   },
   "instrument_label": "SPDR S&P Oil & Gas Exploration & Production ETF",
   "latest_bar": {
-    "adjclose": 155.72000122070312,
+    "adjclose": 155.36000061035156,
     "bar_market_datetime": "2026-12-15T09:30:00-05:00",
-    "close": 155.72000122070312,
+    "close": 155.36000061035156,
     "high": 156.27000427246094,
     "low": 153.58399963378906,
     "open": 153.77499389648438,
-    "regular_market_datetime": "2026-12-15T09:57:16-05:00",
+    "regular_market_datetime": "2026-12-15T10:03:22-05:00",
     "timestamp": 1797345000,
-    "volume": 357132.0
+    "volume": 370683.0
   },
   "market_date": "2026-12-15",
   "market_timezone": "America/New_York",
@@ -28,8 +28,8 @@
     "full_exchange_name": "NYSEArca",
     "instrument_type": "ETF",
     "previous_close": null,
-    "regular_market_price": 155.72,
-    "regular_market_time": 1797346636
+    "regular_market_price": 155.36,
+    "regular_market_time": 1797347002
   },
   "provider": "yahoo_chart",
   "schema_version": 1,

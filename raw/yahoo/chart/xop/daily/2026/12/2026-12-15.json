@@ -11,7 +11,7 @@
                 166.83999633789062,
                 157.24000549316406,
                 155.69000244140625,
-                155.72000122070312
+                155.36000061035156
               ]
             }
           ],
@@ -22,7 +22,7 @@
                 166.83999633789062,
                 157.24000549316406,
                 155.69000244140625,
-                155.72000122070312
+                155.36000061035156
               ],
               "high": [
                 171.08999633789062,
@@ -50,7 +50,7 @@
                 2113700,
                 5090200,
                 3086300,
-                357132
+                370683
               ]
             }
           ]
@@ -85,9 +85,9 @@
           "fiftyTwoWeekLow": 123.16,
           "firstTradeDate": 1150983000,
           "fullExchangeName": "NYSEArca",
-          "fulldayChange": 0.04,
-          "fulldayChangePercent": 0.026,
-          "fulldayPrice": 155.72,
+          "fulldayChange": -0.33,
+          "fulldayChangePercent": -0.212,
+          "fulldayPrice": 155.36,
           "gmtoffset": -18000,
           "hasPrePostMarketData": true,
           "instrumentType": "ETF",
@@ -95,12 +95,12 @@
           "longName": "State Street SPDR S&P Oil & Gas Exploration & Production ETF",
           "priceHint": 2,
           "range": "5d",
-          "regularMarketChangePercent": 0.026,
+          "regularMarketChangePercent": -0.212,
           "regularMarketDayHigh": 156.27,
           "regularMarketDayLow": 153.584,
-          "regularMarketPrice": 155.72,
-          "regularMarketTime": 1797346636,
-          "regularMarketVolume": 357132,
+          "regularMarketPrice": 155.36,
+          "regularMarketTime": 1797347002,
+          "regularMarketVolume": 370683,
           "shortName": "State Street SPDR S&P Oil & Gas",
           "symbol": "XOP",
           "timezone": "EST",
