@@ -1,0 +1,131 @@
+{
+  "chart": {
+    "error": null,
+    "result": [
+      {
+        "indicators": {
+          "adjclose": [
+            {
+              "adjclose": [
+                21.81999969482422,
+                21.68000030517578,
+                22.389999389648438,
+                22.010000228881836,
+                null
+              ]
+            }
+          ],
+          "quote": [
+            {
+              "close": [
+                21.81999969482422,
+                21.68000030517578,
+                22.389999389648438,
+                22.010000228881836,
+                null
+              ],
+              "high": [
+                21.969999313354492,
+                22.079999923706055,
+                22.610000610351562,
+                22.459999084472656,
+                22.040000915527344
+              ],
+              "low": [
+                21.604999542236328,
+                21.6200008392334,
+                22.149999618530273,
+                21.979999542236328,
+                21.719999313354492
+              ],
+              "open": [
+                21.825000762939453,
+                21.940000534057617,
+                22.149999618530273,
+                22.454999923706055,
+                22.0
+              ],
+              "volume": [
+                13544600,
+                24205400,
+                28307600,
+                20191900,
+                25643713
+              ]
+            }
+          ]
+        },
+        "meta": {
+          "chartPreviousClose": 21.84,
+          "currency": "USD",
+          "currentTradingPeriod": {
+            "post": {
+              "end": 1797469200,
+              "gmtoffset": -18000,
+              "start": 1797454800,
+              "timezone": "EST"
+            },
+            "pre": {
+              "end": 1797431400,
+              "gmtoffset": -18000,
+              "start": 1797411600,
+              "timezone": "EST"
+            },
+            "regular": {
+              "end": 1797454800,
+              "gmtoffset": -18000,
+              "start": 1797431400,
+              "timezone": "EST"
+            }
+          },
+          "dataGranularity": "1d",
+          "exchangeName": "PCX",
+          "exchangeTimezoneName": "America/New_York",
+          "fiftyTwoWeekHigh": 37.73,
+          "fiftyTwoWeekLow": 20.44,
+          "firstTradeDate": 1375363800,
+          "fullExchangeName": "NYSEArca",
+          "fulldayChange": 0.0,
+          "fulldayChangePercent": 0.0,
+          "fulldayPrice": 21.89,
+          "gmtoffset": -18000,
+          "hasPrePostMarketData": true,
+          "instrumentType": "ETF",
+          "isCMEFuture": false,
+          "longName": "KraneShares CSI China Internet ETF",
+          "priceHint": 2,
+          "range": "5d",
+          "regularMarketChangePercent": -1.272,
+          "regularMarketDayHigh": 22.04,
+          "regularMarketDayLow": 21.72,
+          "regularMarketPrice": 21.73,
+          "regularMarketTime": 1797368400,
+          "regularMarketVolume": 25643713,
+          "shortName": "KraneShares CSI China Internet ",
+          "symbol": "KWEB",
+          "timezone": "EST",
+          "validRanges": [
+            "1d",
+            "5d",
+            "1mo",
+            "3mo",
+            "6mo",
+            "1y",
+            "2y",
+            "5y",
+            "10y",
+            "ytd",
+            "max"
+          ]
+        },
+        "timestamp": [
+          1796826600,
+          1796913000,
+          1796999400,
+          1797258600,
+          1797345000
+        ]
+      }
+    ]
+  }
+}
