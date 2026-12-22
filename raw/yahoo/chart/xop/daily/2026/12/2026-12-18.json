@@ -7,74 +7,74 @@
           "adjclose": [
             {
               "adjclose": [
-                155.69000244140625,
                 152.07000732421875,
                 152.77000427246094,
                 156.74000549316406,
-                160.0
+                160.0,
+                null
               ]
             }
           ],
           "quote": [
             {
               "close": [
-                155.69000244140625,
                 152.07000732421875,
                 152.77000427246094,
                 156.74000549316406,
-                160.0
+                160.0,
+                null
               ],
               "high": [
-                159.3000030517578,
                 156.27000427246094,
                 153.44000244140625,
                 157.24000549316406,
-                160.59500122070312
+                160.60000610351562,
+                161.33999633789062
               ],
               "low": [
-                155.6699981689453,
                 151.75999450683594,
                 151.61000061035156,
                 153.9600067138672,
-                157.30999755859375
+                157.30999755859375,
+                159.27000427246094
               ],
               "open": [
-                158.0,
                 153.77999877929688,
                 152.77000427246094,
                 154.91000366210938,
-                157.63999938964844
+                157.63999938964844,
+                160.24000549316406
               ],
               "volume": [
-                3086300,
                 4149200,
                 2888700,
                 1940400,
-                3087285
+                3170600,
+                2339248
               ]
             }
           ]
         },
         "meta": {
-          "chartPreviousClose": 157.24,
+          "chartPreviousClose": 155.69,
           "currency": "USD",
           "currentTradingPeriod": {
             "post": {
-              "end": 1797642000,
+              "end": 1797901200,
               "gmtoffset": -18000,
-              "start": 1797627600,
+              "start": 1797886800,
               "timezone": "EST"
             },
             "pre": {
-              "end": 1797604200,
+              "end": 1797863400,
               "gmtoffset": -18000,
-              "start": 1797584400,
+              "start": 1797843600,
               "timezone": "EST"
             },
             "regular": {
-              "end": 1797627600,
+              "end": 1797886800,
               "gmtoffset": -18000,
-              "start": 1797604200,
+              "start": 1797863400,
               "timezone": "EST"
             }
           },
@@ -85,9 +85,9 @@
           "fiftyTwoWeekLow": 123.16,
           "firstTradeDate": 1150983000,
           "fullExchangeName": "NYSEArca",
-          "fulldayChange": 3.38,
-          "fulldayChangePercent": 2.156,
-          "fulldayPrice": 160.12,
+          "fulldayChange": 0.918,
+          "fulldayChangePercent": 0.577,
+          "fulldayPrice": 159.97,
           "gmtoffset": -18000,
           "hasPrePostMarketData": true,
           "instrumentType": "ETF",
@@ -95,12 +95,12 @@
           "longName": "State Street SPDR S&P Oil & Gas Exploration & Production ETF",
           "priceHint": 2,
           "range": "5d",
-          "regularMarketChangePercent": 2.08,
-          "regularMarketDayHigh": 160.595,
-          "regularMarketDayLow": 157.31,
-          "regularMarketPrice": 160.0,
-          "regularMarketTime": 1797627600,
-          "regularMarketVolume": 3087285,
+          "regularMarketChangePercent": 0.904,
+          "regularMarketDayHigh": 161.34,
+          "regularMarketDayLow": 159.27,
+          "regularMarketPrice": 160.49,
+          "regularMarketTime": 1797886800,
+          "regularMarketVolume": 2339248,
           "shortName": "State Street SPDR S&P Oil & Gas",
           "symbol": "XOP",
           "timezone": "EST",
@@ -119,11 +119,11 @@
           ]
         },
         "timestamp": [
-          1797258600,
           1797345000,
           1797431400,
           1797517800,
-          1797604200
+          1797604200,
+          1797863400
         ]
       }
     ]
