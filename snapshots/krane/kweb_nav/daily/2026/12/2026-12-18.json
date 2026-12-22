@@ -1,0 +1,40 @@
+{
+  "captured_at_new_york": "2026-12-21T21:05:41.971237-05:00",
+  "captured_at_shanghai": "2026-12-22T10:05:41.971237+08:00",
+  "captured_at_utc": "2026-12-22T02:05:41.971237+00:00",
+  "formula": "kweb_nav = market_close * (1 - premium_discount)",
+  "krane_premium_discount_row": {
+    "premium_discount": 0.002146459,
+    "source_market_datetime": "2026-12-17T19:00:00-05:00",
+    "source_timestamp_ms": 1797552000000,
+    "source_utc_datetime": "2026-12-18T00:00:00+00:00"
+  },
+  "krane_product_id": "7615",
+  "kweb_nav": 21.773163960099268,
+  "market_close": 21.81999969482422,
+  "market_date": "2026-12-18",
+  "market_timezone": "America/New_York",
+  "premium_discount": 0.002146459,
+  "provider": "krane_yahoo_derived",
+  "schema_version": 1,
+  "series_kind": "nav_like_reference",
+  "source_quality": "derived_from_official_and_market_inputs",
+  "sources": {
+    "krane_premium_discount_url": "https://kraneshares.com/product-json/?pid=7615&type=premium-discount&start=2026-12-18&end=2026-12-18",
+    "krane_product_page_url": "https://kraneshares.com/etf/kweb/",
+    "yahoo_chart_url": "https://query1.finance.yahoo.com/v7/finance/chart/KWEB?range=5d&interval=1d&includePrePost=false"
+  },
+  "symbol": "KWEB",
+  "yahoo_latest_bar": {
+    "close_price": 21.81999969482422,
+    "market_datetime": "2026-12-18T09:30:00-05:00",
+    "timestamp": 1797604200
+  },
+  "yahoo_meta": {
+    "currency": "USD",
+    "exchange_name": "PCX",
+    "instrument_type": "ETF",
+    "previous_close": null,
+    "regular_market_price": 22.19
+  }
+}
