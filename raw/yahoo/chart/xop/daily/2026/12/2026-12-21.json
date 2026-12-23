@@ -7,74 +7,74 @@
           "adjclose": [
             {
               "adjclose": [
-                151.1689910888672,
                 151.86483764648438,
                 155.8113250732422,
                 159.052001953125,
-                160.49000549316406
+                160.49000549316406,
+                null
               ]
             }
           ],
           "quote": [
             {
               "close": [
-                152.07000732421875,
                 152.77000427246094,
                 156.74000549316406,
                 160.0,
-                160.49000549316406
+                160.49000549316406,
+                null
               ],
               "high": [
-                156.27000427246094,
                 153.44000244140625,
                 157.24000549316406,
                 160.60000610351562,
-                161.35000610351562
+                161.35000610351562,
+                164.69000244140625
               ],
               "low": [
-                151.75999450683594,
                 151.61000061035156,
                 153.9600067138672,
                 157.30999755859375,
-                159.25999450683594
+                159.25999450683594,
+                162.11000061035156
               ],
               "open": [
-                153.77999877929688,
                 152.77000427246094,
                 154.91000366210938,
                 157.63999938964844,
-                160.24000549316406
+                160.24000549316406,
+                162.86000061035156
               ],
               "volume": [
-                4149200,
                 2888700,
                 1940400,
                 3170600,
-                2350600
+                2350600,
+                2951487
               ]
             }
           ]
         },
         "meta": {
-          "chartPreviousClose": 155.69,
+          "chartPreviousClose": 152.07,
           "currency": "USD",
           "currentTradingPeriod": {
             "post": {
-              "end": 1797901200,
+              "end": 1797987600,
               "gmtoffset": -18000,
-              "start": 1797886800,
+              "start": 1797973200,
               "timezone": "EST"
             },
             "pre": {
-              "end": 1797863400,
+              "end": 1797949800,
               "gmtoffset": -18000,
-              "start": 1797843600,
+              "start": 1797930000,
               "timezone": "EST"
             },
             "regular": {
-              "end": 1797886800,
+              "end": 1797973200,
               "gmtoffset": -18000,
-              "start": 1797863400,
+              "start": 1797949800,
               "timezone": "EST"
             }
           },
@@ -85,9 +85,9 @@
           "fiftyTwoWeekLow": 123.16,
           "firstTradeDate": 1150983000,
           "fullExchangeName": "NYSEArca",
-          "fulldayChange": 0.918,
-          "fulldayChangePercent": 0.577,
-          "fulldayPrice": 159.97,
+          "fulldayChange": 3.01,
+          "fulldayChangePercent": 1.876,
+          "fulldayPrice": 163.87,
           "gmtoffset": -18000,
           "hasPrePostMarketData": true,
           "instrumentType": "ETF",
@@ -95,12 +95,12 @@
           "longName": "State Street SPDR S&P Oil & Gas Exploration & Production ETF",
           "priceHint": 2,
           "range": "5d",
-          "regularMarketChangePercent": 0.904,
-          "regularMarketDayHigh": 161.34,
-          "regularMarketDayLow": 159.27,
-          "regularMarketPrice": 160.49,
-          "regularMarketTime": 1797886800,
-          "regularMarketVolume": 2339248,
+          "regularMarketChangePercent": 2.106,
+          "regularMarketDayHigh": 164.69,
+          "regularMarketDayLow": 162.11,
+          "regularMarketPrice": 163.87,
+          "regularMarketTime": 1797973200,
+          "regularMarketVolume": 2951487,
           "shortName": "State Street SPDR S&P Oil & Gas",
           "symbol": "XOP",
           "timezone": "EST",
@@ -119,11 +119,11 @@
           ]
         },
         "timestamp": [
-          1797345000,
           1797431400,
           1797517800,
           1797604200,
-          1797863400
+          1797863400,
+          1797949800
         ]
       }
     ]
