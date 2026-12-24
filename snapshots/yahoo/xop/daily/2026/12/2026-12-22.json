@@ -1,11 +1,11 @@
 {
-  "captured_at_new_york": "2026-12-22T19:47:35.256111-05:00",
-  "captured_at_shanghai": "2026-12-23T08:47:35.256111+08:00",
-  "captured_at_utc": "2026-12-23T00:47:35.256111+00:00",
+  "captured_at_new_york": "2026-12-23T20:21:41.616721-05:00",
+  "captured_at_shanghai": "2026-12-24T09:21:41.616721+08:00",
+  "captured_at_utc": "2026-12-24T01:21:41.616721+00:00",
   "encoded_symbol": "XOP",
   "history_summary": {
     "bar_count": 5,
-    "latest_non_null_close_count": 5
+    "latest_non_null_close_count": 4
   },
   "instrument_label": "SPDR S&P Oil & Gas Exploration & Production ETF",
   "latest_bar": {
@@ -13,23 +13,23 @@
     "bar_market_datetime": "2026-12-22T09:30:00-05:00",
     "close": 163.8699951171875,
     "high": 164.69000244140625,
-    "low": 162.11000061035156,
+    "low": 162.08999633789062,
     "open": 162.86000061035156,
-    "regular_market_datetime": "2026-12-22T16:00:00-05:00",
+    "regular_market_datetime": "2026-12-23T16:00:00-05:00",
     "timestamp": 1797949800,
-    "volume": 2951487.0
+    "volume": 3000200.0
   },
   "market_date": "2026-12-22",
   "market_timezone": "America/New_York",
   "meta": {
-    "chart_previous_close": 152.07,
+    "chart_previous_close": 152.77,
     "currency": "USD",
     "exchange_name": "PCX",
     "full_exchange_name": "NYSEArca",
     "instrument_type": "ETF",
     "previous_close": null,
-    "regular_market_price": 163.87,
-    "regular_market_time": 1797973200
+    "regular_market_price": 163.59,
+    "regular_market_time": 1798059600
   },
   "provider": "yahoo_chart",
   "schema_version": 1,
