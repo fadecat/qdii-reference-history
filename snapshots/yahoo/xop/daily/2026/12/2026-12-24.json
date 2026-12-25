@@ -1,7 +1,7 @@
 {
-  "captured_at_new_york": "2026-12-24T19:52:12.527758-05:00",
-  "captured_at_shanghai": "2026-12-25T08:52:12.527758+08:00",
-  "captured_at_utc": "2026-12-25T00:52:12.527758+00:00",
+  "captured_at_new_york": "2026-12-25T18:56:35.378994-05:00",
+  "captured_at_shanghai": "2026-12-26T07:56:35.378994+08:00",
+  "captured_at_utc": "2026-12-25T23:56:35.378994+00:00",
   "encoded_symbol": "XOP",
   "history_summary": {
     "bar_count": 5,
@@ -13,11 +13,11 @@
     "bar_market_datetime": "2026-12-24T09:30:00-05:00",
     "close": 164.9199981689453,
     "high": 165.6300048828125,
-    "low": 163.4499969482422,
+    "low": 163.0,
     "open": 163.0,
     "regular_market_datetime": "2026-12-24T13:00:00-05:00",
     "timestamp": 1798122600,
-    "volume": 860693.0
+    "volume": 860700.0
   },
   "market_date": "2026-12-24",
   "market_timezone": "America/New_York",
