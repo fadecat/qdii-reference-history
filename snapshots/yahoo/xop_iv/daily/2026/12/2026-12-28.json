@@ -1,0 +1,40 @@
+{
+  "captured_at_new_york": "2026-12-28T22:09:51.518285-05:00",
+  "captured_at_shanghai": "2026-12-29T11:09:51.518285+08:00",
+  "captured_at_utc": "2026-12-29T03:09:51.518285+00:00",
+  "encoded_symbol": "%5EXOP-IV",
+  "history_summary": {
+    "bar_count": 1,
+    "latest_non_null_close_count": 1
+  },
+  "instrument_label": "SPDR S&P Oil & Gas Exploration & Production ETF indicative value",
+  "latest_bar": {
+    "adjclose": 164.46090698242188,
+    "bar_market_datetime": "2026-12-28T16:29:45-05:00",
+    "close": 164.46090698242188,
+    "high": 166.0709991455078,
+    "low": 163.922607421875,
+    "open": 164.9499053955078,
+    "regular_market_datetime": "2026-12-28T16:29:45-05:00",
+    "timestamp": 1798493385,
+    "volume": 0.0
+  },
+  "market_date": "2026-12-28",
+  "market_timezone": "America/New_York",
+  "meta": {
+    "chart_previous_close": 164.9513,
+    "currency": "USD",
+    "exchange_name": "ASE",
+    "full_exchange_name": "NYSE American",
+    "instrument_type": "INDEX",
+    "previous_close": null,
+    "regular_market_price": 164.4609,
+    "regular_market_time": 1798493385
+  },
+  "provider": "yahoo_chart",
+  "schema_version": 1,
+  "series_kind": "indicative_value",
+  "source_quality": "primary_reference_candidate",
+  "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EXOP-IV?range=5d&interval=1d",
+  "symbol": "^XOP-IV"
+}
