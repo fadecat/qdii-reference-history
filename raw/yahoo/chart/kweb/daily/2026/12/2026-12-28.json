@@ -7,74 +7,74 @@
           "adjclose": [
             {
               "adjclose": [
-                22.190000534057617,
                 22.209999084472656,
                 22.420000076293945,
                 22.56999969482422,
-                22.040000915527344
+                22.040000915527344,
+                null
               ]
             }
           ],
           "quote": [
             {
               "close": [
-                22.190000534057617,
                 22.209999084472656,
                 22.420000076293945,
                 22.56999969482422,
-                22.040000915527344
+                22.040000915527344,
+                null
               ],
               "high": [
-                22.3700008392334,
                 22.219999313354492,
                 22.43000030517578,
                 22.670000076293945,
-                22.040000915527344
+                22.040000915527344,
+                22.030000686645508
               ],
               "low": [
-                22.18000030517578,
                 21.889999389648438,
                 22.170000076293945,
                 22.514999389648438,
-                21.8799991607666
+                21.8799991607666,
+                21.649999618530273
               ],
               "open": [
-                22.329999923706055,
                 21.899999618530273,
                 22.270000457763672,
                 22.549999237060547,
-                21.94499969482422
+                21.94499969482422,
+                21.969999313354492
               ],
               "volume": [
-                18033500,
                 14303200,
                 18689200,
                 8770500,
-                18496500
+                18496500,
+                17493517
               ]
             }
           ]
         },
         "meta": {
-          "chartPreviousClose": 21.82,
+          "chartPreviousClose": 22.19,
           "currency": "USD",
           "currentTradingPeriod": {
             "post": {
-              "end": 1798506000,
+              "end": 1798592400,
               "gmtoffset": -18000,
-              "start": 1798491600,
+              "start": 1798578000,
               "timezone": "EST"
             },
             "pre": {
-              "end": 1798468200,
+              "end": 1798554600,
               "gmtoffset": -18000,
-              "start": 1798448400,
+              "start": 1798534800,
               "timezone": "EST"
             },
             "regular": {
-              "end": 1798491600,
+              "end": 1798578000,
               "gmtoffset": -18000,
-              "start": 1798468200,
+              "start": 1798554600,
               "timezone": "EST"
             }
           },
@@ -85,9 +85,9 @@
           "fiftyTwoWeekLow": 20.44,
           "firstTradeDate": 1375363800,
           "fullExchangeName": "NYSEArca",
-          "fulldayChange": 0.17,
-          "fulldayChangePercent": 0.758,
-          "fulldayPrice": 22.21,
+          "fulldayChange": -0.42,
+          "fulldayChangePercent": -1.906,
+          "fulldayPrice": 21.62,
           "gmtoffset": -18000,
           "hasPrePostMarketData": true,
           "instrumentType": "ETF",
@@ -95,12 +95,12 @@
           "longName": "KraneShares CSI China Internet ETF",
           "priceHint": 2,
           "range": "5d",
-          "regularMarketChangePercent": -2.348,
-          "regularMarketDayHigh": 22.04,
-          "regularMarketDayLow": 21.88,
-          "regularMarketPrice": 22.04,
-          "regularMarketTime": 1798491600,
-          "regularMarketVolume": 18356747,
+          "regularMarketChangePercent": -1.633,
+          "regularMarketDayHigh": 22.03,
+          "regularMarketDayLow": 21.65,
+          "regularMarketPrice": 21.68,
+          "regularMarketTime": 1798578000,
+          "regularMarketVolume": 17493517,
           "shortName": "KraneShares CSI China Internet ",
           "symbol": "KWEB",
           "timezone": "EST",
@@ -119,11 +119,11 @@
           ]
         },
         "timestamp": [
-          1797863400,
           1797949800,
           1798036200,
           1798122600,
-          1798468200
+          1798468200,
+          1798554600
         ]
       }
     ]
