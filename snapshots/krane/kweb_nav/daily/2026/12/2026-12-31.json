@@ -1,7 +1,7 @@
 {
-  "captured_at_new_york": "2027-01-01T20:11:15.828129-05:00",
-  "captured_at_shanghai": "2027-01-02T09:11:15.828129+08:00",
-  "captured_at_utc": "2027-01-02T01:11:15.828129+00:00",
+  "captured_at_new_york": "2027-01-01T20:28:24.098696-05:00",
+  "captured_at_shanghai": "2027-01-02T09:28:24.098696+08:00",
+  "captured_at_utc": "2027-01-02T01:28:24.098696+00:00",
   "formula": "kweb_nav = market_close * (1 - premium_discount)",
   "krane_premium_discount_row": {
     "premium_discount": -0.006141564,
